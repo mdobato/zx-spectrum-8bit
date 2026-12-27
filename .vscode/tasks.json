@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar y Ejecutar en ZEsarUX",
+            "type": "shell",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\build.ps1",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}

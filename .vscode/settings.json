@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "*.a80": "sjasmplus",
+        "*.z80": "sjasmplus",
+        "*.asm": "sjasmplus",
+        "*.inc": "sjasmplus",
+        "*.list": "sjasmplus-list",
+        "*.lis": "sjasmplus-list"
+    }
+}

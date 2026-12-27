@@ -24,5 +24,5 @@ if (-not (Test-Path "build")) {
 if ($LASTEXITCODE -eq 0) {
     # Si quieres una config propia para el proyecto (opcional):
     # $cfg = "build\zesarux-dev.cfg"
-    & $zesarux --machine 48k --quickexit "build\juego.sna"
+    & $zesarux --machine 48k --nowelcomemessage --quickexit "build\juego.sna"
 }
